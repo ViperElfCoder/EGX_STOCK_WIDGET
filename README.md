@@ -1,0 +1,2 @@
+# EGX_STOCK_WIDGET
+
