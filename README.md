@@ -32,8 +32,6 @@ Pick companies by name, such as "Edita", with no need to know ticker codes.
 Price data comes from a CNBC web endpoint and may be delayed, unavailable
 for some stocks or change without notice. Not financial advice.
 
-## Credits
-Based on [TickrTiles](https://github.com/klindlab/TickrTiles) by klindlab, used under the MIT License.
 
 ---
 
@@ -70,8 +68,5 @@ Based on [TickrTiles](https://github.com/klindlab/TickrTiles) by klindlab, used 
 ## ملاحظات
 مصدر الأسعار CNBC، وممكن تتأخر أو ما تظهرش لبعض الأسهم أو المصدر يتغير.
 الويدجت للمتابعة فقط، وليس نصيحة استثمارية.
-
-## حقوق المشروع
-مبني على [TickrTiles](https://github.com/klindlab/TickrTiles) من klindlab بموجب رخصة MIT.
 
 </div>
