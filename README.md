@@ -5,6 +5,9 @@
 A Rainmeter widget for following Egyptian Exchange (EGX) stocks on your desktop.
 Pick companies by name, such as "Edita", with no need to know ticker codes.
 
+## Download
+**[⬇ Download the latest .rmskin](../../releases/latest)**
+
 ## Features
 - List of 231 EGX stocks with name search
 - One price card per stock, up to 10 cards
@@ -13,7 +16,7 @@ Pick companies by name, such as "Edita", with no need to know ticker codes.
 
 ## Installation
 1. Install [Rainmeter](https://www.rainmeter.net/).
-2. Download the `.rmskin` file from Releases and double-click it.
+2. Download the `.rmskin` file from [Releases](https://github.com/ViperElfCoder/EGX_STOCK_WIDGET/releases/latest) and double-click it.
 3. If the stock list doesn't open, load `EGX\Selector\Selector.ini`.
 
 ## Usage
@@ -29,7 +32,8 @@ Pick companies by name, such as "Edita", with no need to know ticker codes.
 Price data comes from a CNBC web endpoint and may be delayed, unavailable
 for some stocks or change without notice. Not financial advice.
 
-
+## Credits
+Based on [TickrTiles](https://github.com/klindlab/TickrTiles) by klindlab, used under the MIT License.
 
 ---
 
@@ -40,6 +44,9 @@ for some stocks or change without notice. Not financial advice.
 ويدجت لبرنامج Rainmeter لمتابعة أسهم البورصة المصرية (EGX) على سطح المكتب.
 اختار الشركة باسمها، مثلًا Edita، من غير ما تحتاج تعرف كود السهم.
 
+## التحميل
+**[⬇ حمّل آخر نسخة من ملف .rmskin](../../releases/latest)**
+
 ## المميزات
 - قائمة فيها 231 سهم مع بحث باسم الشركة
 - كارت سعر لكل سهم، لحد 10 كروت
@@ -48,7 +55,7 @@ for some stocks or change without notice. Not financial advice.
 
 ## التثبيت
 1. ثبّت برنامج [Rainmeter](https://www.rainmeter.net/).
-2. نزّل ملف `.rmskin` من صفحة Releases وافتحه.
+2. نزّل ملف `.rmskin` من صفحة [Releases](https://github.com/ViperElfCoder/EGX_STOCK_WIDGET/releases/latest) وافتحه.
 3. لو القائمة ما ظهرتش، شغّل `EGX\Selector\Selector.ini`.
 
 ## الاستخدام
@@ -64,5 +71,7 @@ for some stocks or change without notice. Not financial advice.
 مصدر الأسعار CNBC، وممكن تتأخر أو ما تظهرش لبعض الأسهم أو المصدر يتغير.
 الويدجت للمتابعة فقط، وليس نصيحة استثمارية.
 
+## حقوق المشروع
+مبني على [TickrTiles](https://github.com/klindlab/TickrTiles) من klindlab بموجب رخصة MIT.
 
 </div>
